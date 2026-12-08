@@ -49,4 +49,20 @@ public class MemberController {
 		return "sign_up_ok";
 	}
 	
+	// 회원로그인
+	@RequestMapping("/signin")
+	public String signIn() {
+		
+		
+		return "sign_in";
+	}
+	
+	@RequestMapping("/signInConfirm")
+	public String signInConfirm(MemberDto memberDto) {
+		
+		memberService.signInConfirm(memberDto);
+		
+		return "sign_in_ok";
+	}
+	
 }

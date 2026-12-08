@@ -20,6 +20,12 @@ public class MemberService {
 		
 	}
 
+	public void signInConfirm(MemberDto memberDto) {
+
+		memberDao.searchMemberByMemIdAndMemPw(memberDto);
+		
+	}
+
 	
 
 }
